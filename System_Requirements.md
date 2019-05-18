@@ -6,3 +6,6 @@ This page lists the folder structure of the latest version of StimuliXpert
 | **STORAGE** | 10MB hard drive space                       |
 | **WMP** | Windows media player 11                     |
 | **WF** | Windows framework 4.5 (or Higher)           |
+
+
+**Note:** Windows media player and framework must be installed
