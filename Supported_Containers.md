@@ -1,4 +1,4 @@
-This page lists the Supported Video Format File by the latest version of StimuliXpert
+This page lists the Supported Containers by the latest version of StimuliXpert
 
 | Container             | Supported Codecs                                                  |
 |-----------------------|-------------------------------------------------------------------|
