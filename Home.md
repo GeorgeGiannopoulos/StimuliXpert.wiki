@@ -1,1 +1,4 @@
-![asd](/screenshots/main_window.png)Welcome to the StimuliXpert wiki!
+Welcome to the StimuliXpert wiki!
+
+[[/screenshots/main_window.png|ALT TEXT]]
+
