@@ -2,4 +2,4 @@
 
 ## [Getting Started](Changelogs)
 * [**Changelogs**](Changelogs)
-* [Folder Structure](Folder Structure)
+* [Folder Structure](Changelogs)
