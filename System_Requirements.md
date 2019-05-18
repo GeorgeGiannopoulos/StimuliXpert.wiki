@@ -9,4 +9,4 @@ This page lists the System Requirements that are required by the latest version 
 | **WMP**     | Windows media player 11                     |
 | **WF**      | Windows framework 4.5 (or Higher)           |
 
-**Note:** Windows media player and framework must be installed
+**Note:** Windows media player and .net framework must be installed
