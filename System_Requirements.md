@@ -1,4 +1,4 @@
-This page lists the folder structure of the latest version of StimuliXpert
+This page lists the System Requirements that are required by the latest version of StimuliXpert
 
 | Package     | Version                                     |
 |-------------|---------------------------------------------|
