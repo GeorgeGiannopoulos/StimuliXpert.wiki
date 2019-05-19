@@ -3,7 +3,7 @@
 |Version|1.0.0|
 |:---:|:---:|
 
-1. [Convert_Delimited_Files](Convert-Delimited-Files#convert_delimited_files)
+1. [Convert Delimited Files](Convert-Delimited-Files#convert-delimited-files)
 
 ## Convert Delimited Files
 The StimuliXpert allows the user to control the format of the output file before and after the experiment.
