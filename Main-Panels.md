@@ -71,10 +71,10 @@ Also, the user can pause or continue the experiment using the space bar or the E
 | # of elements before evaluation | Set the # of files between evaluation images* |
 | Evaluation time                 | Set the duration of every evaluation image |
 | Background color                | Set the color of the presentation’s background |
-| Fication Cross                  | Displays a "fixation cross" before each stimulus |
+| Fixation Cross                  | Displays a "fixation cross" before each stimulus |
 | Display method                  | Select aspect radio |
 | Keystroke log                   | Logs keystrokes in a csv file* |
-| Random sequence                 | Diplays the audiovisual files with a random order |
+| Random sequence                 | Displays the audiovisual files with a random order |
 | Output path                     | Output path for recorded EEG and keystrokes' csv files |
 | Output name                     | Set the name of the output files* |
 
@@ -103,7 +103,7 @@ is located and then from the hidden menu **Screen Selection** to select the seco
 This option is useful in cases where the user wants to control the experiment so he/she can
 Start, Stop, Pause or Continue the audiovisual Stimulus or check the status of the Emotic headset
  
-| Button            | Action |
+| Button           | Action |
 |------------------|--------|
 | Identify         | Displays a unique number on each monitor |
 | Drop-Down menu   | Select the secondary screen |
