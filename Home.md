@@ -1,10 +1,6 @@
-[[/screenshots/main_window.png|StimuliXpert]]
-
 # Welcome to the StimuliXpert wiki!
 
-| Latest Version  | [**1.0.0**](https://github.com/GeorgeGiannopoulos/StimuliXpert/releases/tag/v1.0.0)  | [Changelog](Changelogs)  |
-|:---:|:---:|:---:|
-
+[[/screenshots/main_window.png|StimuliXpert]]
 
 ## What is StimuliXpert?
 **StimuliXpert improves the synchronization between EEG signals and emotional stimulus and helps the user to report the  emotional arousal & valence in real time**
