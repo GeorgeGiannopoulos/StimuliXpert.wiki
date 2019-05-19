@@ -11,7 +11,7 @@
 ## [Technical information](System-Requirements)
 * [System Requirements](System-Requirements)
 
-## [Media Supported Formats](Audio-Formats)
+## [Supported MediaFormats](Audio-Formats)
 * [Audio Formats](Audio-Formats)
 * [Video Formats](Video-Formats)
 * [Images Formats](Images-Formats)
