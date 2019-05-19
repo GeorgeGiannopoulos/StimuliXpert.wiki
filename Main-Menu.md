@@ -10,6 +10,14 @@
 5. [Help](Main-Menu#Help)
 
 ## Main Menu:
+
+| Button | Action |
+|--------|--------|
+| New    | Changes the **Record Option** values to their default ones |
+| Save   | Saves the **Record Option** values to a file |
+| Load   | Loads the **Record Option** values from a file |
+| Exit   | Exits the application |
+
 ## File:
 ## Stimuli:
 ## Tools:
