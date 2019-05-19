@@ -4,10 +4,10 @@
 |:---:|:---:|
 
 1. [Main Menu](Main-Menu#main-menu)
-2. [File](Main-Menu#File)
-3. [Stimuli](Main-Menu#Stimuli)
-4. [Tools](Main-Menu#Tools)
-5. [Help](Main-Menu#Help)
+2. [File](Main-Menu#file)
+3. [Stimuli](Main-Menu#stimuli)
+4. [Tools](Main-Menu#tools)
+5. [Help](Main-Menu#help)
 
 ## Main Menu:
 
@@ -34,7 +34,7 @@
 | Button   | Action |
 |----------|--------|
 | Add      | Add media files in the list for presentation |
-| Delete   | Δelete selected media files from the list |
+| Delete   | Delete selected media files from the list |
 | Clear    | Clear media files from the list |
 | Up       | Move one row to the top the selected files |
 | Down     | Move one row to the bottom the selected files |
@@ -44,7 +44,8 @@
 | Stop     | Stop media presentation and emotiv recording |
 
 **Note** It is not recommended to pause the experiment because the program continues to record the
-EEG data and appended them to the final file
+EEG data and append them to the final file
+
 
 ## Tools:
 
@@ -54,6 +55,7 @@ EEG data and appended them to the final file
 | Attributes              | Displays additional options for characterizing the audiovisual files |
 | Convert delimited files | Convert the format of a recorded file (.csv to .txt, .txt to .csv, change the delimiter |
 | Settings                | Specify application settings |
+
 
 ## Help:
 

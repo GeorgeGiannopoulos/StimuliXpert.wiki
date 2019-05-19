@@ -2,6 +2,7 @@
 
 ## [Getting Started](Main-Menu)
 * [**Main Menu**](Main-Menu)
+* [Main Panels](Main-Panels)
 * [Changelogs](Changelogs)
 * [Folder Structure](Folder-Structure)
 

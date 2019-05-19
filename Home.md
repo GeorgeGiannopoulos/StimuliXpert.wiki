@@ -1,6 +1,4 @@
-***
 [[/screenshots/main_window.png|StimuliXpert]]
-***
 
 # Welcome to the StimuliXpert wiki!
 
