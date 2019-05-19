@@ -1,17 +1,10 @@
 [[/screenshots/analysis_1.png|analysis main window]]
 
-|Version|1.0.0|
-|:---:|:---:|
+## Table of contents
+| [Analysis](Analysis#analysis) | [Main Menu](Analysis#main-menu) | [File](Analysis#file) | [Tools](Analysis#tools) | [First Panel](Analysis#first-panel) | [Second Panel](Analysis#second-panel) | [Third Panel](Analysis#third-panel) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
-1. [Analysis](Analysis#analysis)
-2. [Main Menu](Analysis#main-menu)
-3. [File](Analysis#file)
-4. [Tools](Analysis#tools)
-5. [First Panel](Analysis#first-panel)
-6. [Second Panel](Analysis#second-panel)
-7. [Third Panel](Analysis#third-panel)
-
-## Analysis:
+## Analysis
 The StimuliXpert contains a variety of tools which can assist in processing the recorded EEG data.
 These tools are gathered into a new window which can be accessed by clicking the **Analysis** button.
 **Analysis** enables the user to analyze the total EEG signals or to analyze each stimulus file separately.
@@ -20,17 +13,13 @@ Once the user has selected the experiment file(s) to be processed, he/she can ch
 - per Channels analysis
 - correlation coefficients analysis
 
-
-## Main Menu:
-
+## Main Menu
 | Button  | Action |
 |---------|--------|
 | File    | Choose a new recorded file or Export results to text or png format |
 | Tools   | Copy Plot to Clipboard |
 
-
-## File:
-
+## File
 | Button                               | Action |
 |--------------------------------------|--------|
 | New                                  | The user can initialize the data displayed by selecting a new log file |
@@ -40,9 +29,7 @@ Once the user has selected the experiment file(s) to be processed, he/she can ch
 | Save correlation coefficients to txt | Save the correlation coefficients to a .csv file |
 | Exit                                 | Exit the application |
 
-
-## Tools:
-
+## Tools
 | Button                                   | Action |
 |------------------------------------------|--------|
 | Copy Plot to Clipboard (1920x1080)       | Copies the charts to Clipboard using 1920x1080 resolution |
@@ -86,7 +73,6 @@ The diagrams show waveforms in time analysis (as recorded by Emotiv EPOC) and in
 
 In the last tab, the user can select the desired channel in which he/she wants to review the correlation coefficients of that channel series with the emotional Valence or Arousal as described by the subject 
 during the experiment (using a keyboard, a mouse or a digitizer).
-
 
 **Note:** The image shown on this tab illustrates two rows with data and five columns.
 The rows represent valence and arousal, while the columns correspond to the frequency bands.
