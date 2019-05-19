@@ -4,7 +4,7 @@
 * [**Main Menu**](Main-Menu)
 * [Main Panels](Main-Panels)
 * [Attributes](Attributes)
-* [Convert-Delimited-Files](Convert-Delimited-Files)
+* [Convert Delimited Files](Convert-Delimited-Files)
 * [Changelogs](Changelogs)
 * [Folder Structure](Folder-Structure)
 
