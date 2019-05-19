@@ -10,6 +10,7 @@
 4. [Record Options](Main-Panels#record-options)
 5. [Hidden Menu](Main-Panels#hidden-menu)
 
+
 ## Main Panels:
 
 | Panel         | Action |
@@ -52,9 +53,12 @@
 | Continue | Continue media presentation and emotiv recording |
 | Stop     | Stop media presentation and emotiv recording |
 
-**Warning** It is not recommended to pause the experiment because the program continues to record the
+**Warning:**
+It is not recommended to pause the experiment because the program continues to record the
 EEG data and append them to the final file
-**Note** The user can use the mouse or keyboard to change the audiovisual file list (e.g. Drag n Drop, Delete Button)
+
+**Note:**
+The user can use the mouse or keyboard to change the audiovisual file list (e.g. Drag n Drop, Delete Button)
 Also, the user can pause or continue the experiment using the space bar or the Esc key respectively
 
 ## Record Options:
@@ -66,7 +70,7 @@ Also, the user can pause or continue the experiment using the space bar or the E
 | Counter                         | Set the counter down time (plus 1 second for loading) |
 | # of elements before evaluation | Set the # of files between evaluation images* |
 | Evaluation time                 | Set the duration of every evaluation image |
-| Background color                | Set the color of the presentation’s background |
+| Background color                | Set the color of the presentationâ€™s background |
 | Fication Cross                  | Displays a "fixation cross" before each stimulus |
 | Display method                  | Select aspect radio |
 | Keystroke log                   | Logs keystrokes in a csv file* |
@@ -81,9 +85,9 @@ Also, the user can pause or continue the experiment using the space bar or the E
 4. Date and time of the experiment are appended to the output file
 
 ## Hidden Menu:
-The main window contains the necessary elements and options that help the user to conducts an experiment.
+The main window contains the necessary elements and options that help the user to conduct an experiment.
 However, there are some hidden options that the user can select in order prior to running the experiment.
-The user can navigate to **tools** -> **different screen**or **tools -> attributes**, which respectively display two new element in the main window:
+The user can navigate to **tools** -> **different screen** or **tools -> attributes**, which respectively display two new element in the main window:
 
 [[/screenshots/main_window_exptended.png|main_window_exptended]]
 
@@ -118,7 +122,7 @@ For the first step, the user can do one of the actions listed in the following t
 | Up     | Move one row to the top the selected attribute |
 | Down   | Move one row to the bottom the selected attribute |
 
-**Note:** When the user select to add a new attribute the following windows is appeared:
+**Note:** When the user selects to add a new attribute, then the following window appears:
 
 [[/screenshots/attriutes.png|attriutes]]
 
