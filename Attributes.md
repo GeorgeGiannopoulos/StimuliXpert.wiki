@@ -1,4 +1,4 @@
-[[/screenshots/attriutes_main.png|attriutes_main]]
+[[/screenshots/attributes_main.png|attributes_main]]
 
 |Version|1.0.0|
 |:---:|:---:|
@@ -14,15 +14,15 @@ This process consists of two steps. The user must first create the attributes an
 ## Add Attributes:
 When the user selects to add a new attribute, then the following window appears:
 
-[[/screenshots/attriutes.png|attriutes]]
+[[/screenshots/attributes_add.png|attributes_add]]
 
 **Note**: If the user wishes to modify the name or the values of an attribute, then he/she can double-click on it.
 
-##Set Attributes:
+## Set Attributes:
 When the user selects to set an attribute to an audiovisual file, then the following window appears:
 In order for this window to appear, the user must select the **Attributes** button that was appeared in the Stimuli Files element, next to the list of the audiovisual files.
 
-[[/screenshots/attriutes2.png|set_attriutes]]
+[[/screenshots/attributes_set.png|attributes_set]]
 
 
 In the new window that appears, there is a table that contains all the audiovisual files in the first column, where each row corresponds to a file.
