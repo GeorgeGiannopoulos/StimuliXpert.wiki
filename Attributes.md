@@ -28,6 +28,6 @@ In order for this window to appear, the user must select the **Attributes** butt
 In the new window that appears, there is a table that contains all the audiovisual files in the first column, where each row corresponds to a file.
 The other columns represent each of the attributes. The user must assign an attribute value in each cell, using the drop-down menus below the table.
 In order to assign an attribute value, the user must select an audiovisual file in the first drop-down menu and then select attributes and their values from the other two drop-down menus
-When the user selects a value for each attribute, he must press the "Set" button to finalize the selection.
+When the user selects a value for each attribute, he/she must press the "Set" button to finalize the selection.
 
 **Warning:** There is no option to edit the attribute values that were given to the audiovisual files. If the user wishes to change a value, he/she must set all the attribute values from the beginning.
