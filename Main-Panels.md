@@ -13,7 +13,7 @@
 
 ## Main Panels:
 
-| Panel         | Action |
+| Panel          | Action |
 |----------------|--------|
 | Emotiv Status  | Displays Connectivity/Battery/Signal status |
 | Stimuli Files  | Select/Reorder the **Stimuli Files** or Control the experiment |
@@ -46,8 +46,8 @@
 
 ## Stimuli Control:
 
-| Button        | Action |
-|---------------|--------|
+| Button   | Action |
+|----------|--------|
 | Start    | Start media presentation and emotiv recording |
 | Pause    | Pause media presentation and emotiv recording |
 | Continue | Continue media presentation and emotiv recording |
@@ -111,8 +111,6 @@ Start, Stop, Pause or Continue the audiovisual Stimulus or check the status of t
 
 ### Attributes
 This element is related to the attributes that the user can assign to the audiovisual files.
-This process consists of two steps. The user must first create the attributes and then to characterize each file in the list using these attribute.
-For the first step, the user can do one of the actions listed in the following table.
 
 | Button | Action |
 |--------|--------|
@@ -122,7 +120,4 @@ For the first step, the user can do one of the actions listed in the following t
 | Up     | Move one row to the top the selected attribute |
 | Down   | Move one row to the bottom the selected attribute |
 
-**Note:** When the user selects to add a new attribute, then the following window appears:
-
-[[/screenshots/attriutes.png|attriutes]]
-
+**Note:** For more information about attributes go [here](https://github.com/GeorgeGiannopoulos/StimuliXpert/wiki/Attributes)

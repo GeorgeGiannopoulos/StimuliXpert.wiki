@@ -6,5 +6,3 @@ This page lists the Supported Containers by the latest version of StimuliXpert
 | ASF                   | Audio: WMA Standard and WMA Professional<br>Video: WMV and VC-1   |
 | MP4                   | Audio: AAC-LC, HE-AAC v1 (AAC+), HE-AAC v2 (eAAC+), MPEG-4 Part 2<br>Video: H.264 |
 | 3GP, 3G2              | Audio: AAC-LC, HE-AAC v1 (AAC+), HE-AAC v2 (eAAC+), AMR-NR<br>Video: H.264, H.263 |
-                        
-                        
