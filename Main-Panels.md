@@ -6,9 +6,9 @@
 1. [Main Panels](Main-Panels#main-panels)
 2. [Emotiv Status](Main-Panels#emotiv-status)
 3. [Stimuli Files](Main-Panels#stimuli-files)
-3. [Stimuli Control](Main-Panels#stimuli-control)
-4. [Record Options](Main-Panels#record-options)
-5. [Hidden Menu](Main-Panels#hidden-menu)
+4. [Stimuli Control](Main-Panels#stimuli-control)
+5. [Record Options](Main-Panels#record-options)
+6. [Hidden Menu](Main-Panels#hidden-menu)
 
 
 ## Main Panels:
