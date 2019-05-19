@@ -1,4 +1,4 @@
-[[/screenshots/convert_delimited_files.png|convert_delimited_files]]
+[[/screenshots/converted_delimiter.png|convert_delimited_files]]
 
 |Version|1.0.0|
 |:---:|:---:|
@@ -6,13 +6,12 @@
 1. [Convert_Delimited_Files](Convert-Delimited-Files#convert_delimited_files)
 
 ## Convert Delimited Files
-[[/screenshots/converted_delimiter.png|Convert Delimited Files]]
-
 The StimuliXpert allows the user to control the format of the output file before and after the experiment.
 
 The user can select the format of the recorded file before the experiment, if he/she navigates to **tools -> setting -> output**
 
 If the user wants to change the format of the recorded file, after the experiment, then he/she must navigate to **tools -> convert delimited files**
+
 The program provides four options:
 - The user can select the new delimiter. The user can select between **Space**, **Comma(,)**, **Semi-colon(;)**, **Colon(:)**, **Bar(|)** and **Tab**
 - The user can select the file extension (.txt or .csv)
