@@ -3,14 +3,14 @@
 ## [Getting Started](Main-Menu)
 * [**Main Menu**](Main-Menu)
 * [Changelogs](Changelogs)
-* [Folder Structure](Folder_Structure)
+* [Folder Structure](Folder-Structure)
 
-## [Technical information](System_Requirements)
-* [System Requirements](System_Requirements)
+## [Technical information](System-Requirements)
+* [System Requirements](System-Requirements)
 
-## [Media Supported Formats](Audio_Formats)
-* [Audio Formats](Audio_Formats)
-* [Video Formats](Video_Formats)
-* [Images Formats](Images_Formats)
-* [Supported Containers](Supported_Containers)
+## [Media Supported Formats](Audio-Formats)
+* [Audio Formats](Audio-Formats)
+* [Video Formats](Video-Formats)
+* [Images Formats](Images-Formats)
+* [Supported Containers](Supported-Containers)
 
