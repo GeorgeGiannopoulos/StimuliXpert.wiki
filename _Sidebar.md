@@ -1,7 +1,8 @@
 # [Wiki Home Page](https://github.com/GeorgeGiannopoulos/StimuliXpert/wiki)
 
-## [Getting Started](Changelogs)
-* [**Changelogs**](Changelogs)
+## [Getting Started](Main-Menu)
+* [**Main Menu**](Main-Menu)
+* [Changelogs](Changelogs)
 * [Folder Structure](Folder_Structure)
 
 ## [Technical information](System_Requirements)
