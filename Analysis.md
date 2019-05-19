@@ -80,5 +80,7 @@ The colors of the coefficients have been calculated by a process called color ma
 corresponds to values of correlation coefficients close to -1 while the red at values close to 1.
 The green color indicates almost zero values for the corresponding coefficient correlation.
 
-[[/screenshots/color_map.png|color map]]
+#### ColorMap scale
+<img src="https://raw.githubusercontent.com/wiki/GeorgeGiannopoulos/StimuliXpert/screenshots/color_map.png" width="300">
+
 
