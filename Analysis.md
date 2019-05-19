@@ -10,7 +10,7 @@
 
 ## Analysis:
 The StimuliXpert contains a variety of tools which can assist in processing the recorded EEG data.
-These tools are gathered into a new window which can be accessed by clicking the **Analysis* button.
+These tools are gathered into a new window which can be accessed by clicking the **Analysis** button.
 
 
 ## Main Menu:
