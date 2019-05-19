@@ -30,5 +30,5 @@ The StimuliXpert software was designed to optimize the brain-computer interface 
 - Controls the experiments (Start, Stop, Pause, Continue)
 
 
-## Installation:
+## Installation
 Binaries are provided with each StimuliXpert release on the [Releases Page](https://github.com/GeorgeGiannopoulos/StimuliXpert/releases)
