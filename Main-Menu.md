@@ -1,12 +1,10 @@
 [[/screenshots/main_window.png|main_window]]
 
 ## Table of contents
-
 |[Main Menu](Main-Menu#main-menu) | [File](Main-Menu#file) | [Stimuli](Main-Menu#stimuli) | [Tools](Main-Menu#tools) | [Help](Main-Menu#help) |
 |:---:|:---:|:---:|:---:|:---:|
 
-## Main Menu:
-
+## Main Menu
 | Button  | Action |
 |---------|--------|
 | File    | The user can initialize the **Record Option** values or save/load them to/from a file |
@@ -14,8 +12,7 @@
 | Tools   | Set Attributes or App settings, Convert recorded data and Select between monitor |
 | Help    | Display Application's information |
 
-## File:
-
+## File
 | Button | Action |
 |--------|--------|
 | New    | Change the **Record Option** values to their default ones |
@@ -23,8 +20,7 @@
 | Load   | Load the **Record Option** values from a file |
 | Exit   | Exit the application |
 
-## Stimuli:
-
+## Stimuli
 | Button   | Action |
 |----------|--------|
 | Add      | Add media files in the list for presentation |
@@ -40,8 +36,7 @@
 **Note** It is not recommended to pause the experiment because the program continues to record the
 EEG data and append them to the final file
 
-## Tools:
-
+## Tools
 | Button                  | Action |
 |-------------------------|--------|
 | Different Screens       | Select primary (control window) and secondary (experiment window) screens on a multi-screen system |
@@ -49,8 +44,7 @@ EEG data and append them to the final file
 | Convert delimited files | Convert the format of a recorded file (.csv to .txt, .txt to .csv, change the delimiter |
 | Settings                | Specify application settings |
 
-## Help:
-
+## Help
 | Button | Action |
 |--------|--------|
 | About  | Display Application's information |
