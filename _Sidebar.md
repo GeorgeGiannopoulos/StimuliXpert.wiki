@@ -6,10 +6,10 @@
 * [Attributes](Attributes)
 * [Analysis](Analysis)
 * [Convert Delimited Files](Convert-Delimited-Files)
+
+## [Technical information](Changelogs)
 * [Changelogs](Changelogs)
 * [Folder Structure](Folder-Structure)
-
-## [Technical information](System-Requirements)
 * [System Requirements](System-Requirements)
 
 ## [Supported MediaFormats](Audio-Formats)
