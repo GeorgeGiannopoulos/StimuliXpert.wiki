@@ -2,8 +2,8 @@
 
 ## Table of contents
 
-|:---:|:---:|:---:|:---:|:---:|
 |[Main Menu](Main-Menu#main-menu) | [File](Main-Menu#file) | [Stimuli](Main-Menu#stimuli) | [Tools](Main-Menu#tools) | [Help](Main-Menu#help) |
+|:---:|:---:|:---:|:---:|:---:|
 
 ## Main Menu:
 
