@@ -1,18 +1,10 @@
 [[/screenshots/main_window.png|main_window]]
 
-|Version|1.0.0|
-|:---:|:---:|
+## Table of contents
+| [Main Panels](Main-Panels#main-panels) | [Emotiv Status](Main-Panels#emotiv-status) | [Stimuli Files](Main-Panels#stimuli-files) | [Stimuli Control](Main-Panels#stimuli-control) | [Record Options](Main-Panels#record-options) | [Hidden Menu](Main-Panels#hidden-menu) |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 
-1. [Main Panels](Main-Panels#main-panels)
-2. [Emotiv Status](Main-Panels#emotiv-status)
-3. [Stimuli Files](Main-Panels#stimuli-files)
-4. [Stimuli Control](Main-Panels#stimuli-control)
-5. [Record Options](Main-Panels#record-options)
-6. [Hidden Menu](Main-Panels#hidden-menu)
-
-
-## Main Panels:
-
+## Main Panels
 | Panel          | Action |
 |----------------|--------|
 | Emotiv Status  | Displays Connectivity/Battery/Signal status |
@@ -20,9 +12,7 @@
 | Record Options | Select the recording option of the experiment  |
 | Hidden Menu    | Select between Different Screens, Set Attributes to audiovisual files |
 
-
-## Emotiv Status:
-
+## Emotiv Status
 | Icons                     | Action |
 |---------------------------|--------|
 | Emotiv Channel Status     | Displays the status of each of the 14 channels |
@@ -30,9 +20,7 @@
 | Emotiv Battery Percentage | Displays Battery Percentage |
 | Emotiv Signal Strength    | Displays Signal Strength |
 
-
-## Stimuli Files:
-
+## Stimuli Files
 | Button        | Action |
 |---------------|--------|
 | Add           | Add media files in the list for presentation |
@@ -43,9 +31,7 @@
 | Attribute     | Assign attribute values to the audiovisual files |
 | Clear Attribs | Clear all attribute values |
 
-
-## Stimuli Control:
-
+## Stimuli Control
 | Button   | Action |
 |----------|--------|
 | Start    | Start media presentation and emotiv recording |
@@ -61,8 +47,7 @@ EEG data and append them to the final file
 The user can use the mouse or keyboard to change the audiovisual file list (e.g. Drag n Drop, Delete Button)
 Also, the user can pause or continue the experiment using the space bar or the Esc key respectively
 
-## Record Options:
-
+## Record Options
 | Variables                       | Action |
 |---------------------------------|--------|
 | Display time                    | Set presentation time for images* |
@@ -107,7 +92,6 @@ Start, Stop, Pause or Continue the audiovisual Stimulus or check the status of t
 |------------------|--------|
 | Identify         | Displays a unique number on each monitor |
 | Drop-Down menu   | Select the secondary screen |
-
 
 ### Attributes
 This element is related to the attributes that the user can assign to the audiovisual files.
