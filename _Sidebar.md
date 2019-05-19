@@ -12,9 +12,9 @@
 * [Folder Structure](Folder-Structure)
 * [System Requirements](System-Requirements)
 
-## [Supported MediaFormats](Audio-Formats)
+## [Supported Media Formats](Audio-Formats)
 * [Audio Formats](Audio-Formats)
 * [Video Formats](Video-Formats)
 * [Images Formats](Images-Formats)
-* [Supported Containers](Supported-Containers)
+* [Supported Media Containers](Supported-Containers)
 
